@@ -1,4 +1,5 @@
 using SilaghiTanialab7.Models;
+using SilaghiTanialab7.Data;
 namespace SilaghiTanialab7;
 
 public partial class ListEntryPage : ContentPage
